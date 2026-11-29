@@ -1,0 +1,19 @@
+Sara Johnson
+Data Analyst
+sara.johnson@example.com
+
+SUMMARY
+Data analyst who turns messy business data into clear reports. Some Python scripting for automation.
+
+SKILLS
+SQL, Excel, Tableau, Power BI, basic Python
+
+EXPERIENCE
+Data Analyst, Harbor Insurance (2021-Present)
+- Built Tableau dashboards for claims analysis. Used Python scripts to automate weekly reporting.
+
+Business Analyst, Greenleaf (2019-2021)
+- Wrote SQL queries and Excel models for sales forecasting.
+
+EDUCATION
+B.B.A. Business Analytics, University of Illinois, 2019

@@ -1,0 +1,19 @@
+Alex Smith
+Cybersecurity Analyst
+alex.smith@example.com
+
+SUMMARY
+Cybersecurity analyst with 4 years of experience securing cloud environments and performing incident response.
+
+SKILLS
+Python, Splunk, Wireshark, SIEM, AWS Security, Network Security, Linux
+
+EXPERIENCE
+Cybersecurity Analyst, SecureTech Solutions (2022-Present)
+- Monitored enterprise security logs, identified threats using Splunk, and led incident response.
+
+Junior Security Administrator, NetGuard Systems (2020-2022)
+- Managed firewall configurations and performed regular vulnerability assessments.
+
+EDUCATION
+B.S. Cybersecurity, Penn State University, 2020

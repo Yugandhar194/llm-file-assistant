@@ -1,0 +1,19 @@
+Rahul Verma
+Java Backend Engineer
+rahul.verma@example.com
+
+SUMMARY
+Backend engineer with 6 years of experience designing Java and Spring Boot services.
+
+SKILLS
+Java, Spring Boot, Hibernate, MySQL, Kafka, JUnit, Maven
+
+EXPERIENCE
+Senior Java Engineer, FinEdge (2020-Present)
+- Designed payment microservices in Spring Boot processing 500K transactions daily.
+
+Java Developer, Infosys (2017-2020)
+- Maintained banking back-end modules and wrote JUnit test suites.
+
+EDUCATION
+B.Tech Computer Engineering, Pune University, 2017

@@ -1,0 +1,19 @@
+Emily Chen
+Full Stack Developer
+emily.chen@example.com
+
+SUMMARY
+Full stack developer with 3 years of experience in Python and JavaScript.
+
+SKILLS
+Python, FastAPI, React, MongoDB, Git, Docker
+
+EXPERIENCE
+Full Stack Developer, Brightside (2022-Present)
+- Built FastAPI services in Python and React front ends for a healthcare scheduling product.
+
+Intern, CloudNine (2021)
+- Automated report generation with Python scripts.
+
+EDUCATION
+B.S. Information Systems, University of Washington, 2022
