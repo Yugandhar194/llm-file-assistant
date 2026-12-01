@@ -25,7 +25,7 @@ def test_read_missing_and_unsupported():
 def test_list_files_filter():
     all_files = fs_tools.list_files("resumes")
     pdfs = fs_tools.list_files("resumes", "pdf")  # dot is optional
-    assert len(all_files) == 8 and len(pdfs) == 3
+    assert len(all_files) == 10 and len(pdfs) == 4
     assert {"name", "size_bytes", "modified"} <= set(all_files[0])
     assert "error" in fs_tools.list_files("no_such_dir")[0]
 

@@ -8,7 +8,7 @@ fs_tools.py	Part A: read_file, list_files, write_file, search_in_file
 llm_file_assistant.py	Part B: tool schemas and the tool-calling loop (interactive CLI)
 generate_samples.py	Creates the 8 dummy resumes in resumes/
 test_fs_tools.py	Quick checks for the tools (no API key needed)
-resumes/	3 PDF, 3 TXT, 2 DOCX sample resumes
+resumes/	4 PDF, 4 TXT, 2 DOCX sample resumes
 Setup
 bash
 python -m venv venv
@@ -16,7 +16,7 @@ venv\Scripts\activate          # Windows (macOS/Linux: source venv/bin/activate)
 pip install -r requirements.txt
 copy .env.example .env         # macOS/Linux: cp .env.example .env
 
-Open .env and set GEMINI_API_KEY (free key from aistudio.google.com/apikey). Optionally set GEMINI_MODEL (default gemini-3.6-flash) if you want a different model.
+Open .env and set GEMINI_API_KEY (free key from aistudio.google.com/apikey). Optionally set GEMINI_MODEL (default gemini-3.5-flash-lite) if you want a different model.
 
 The sample resumes are already included. To regenerate them: python generate_samples.py.
 

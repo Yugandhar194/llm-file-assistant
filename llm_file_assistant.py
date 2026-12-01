@@ -19,7 +19,7 @@ import fs_tools
 
 load_dotenv()
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MAX_STEPS = 15            # safety cap on tool-call rounds per question
 MAX_RESULT_CHARS = 30000  # keep huge files from flooding the context
 ROOT = Path.cwd().resolve()  # tools may only touch files under this folder
